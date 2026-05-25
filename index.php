@@ -4,20 +4,20 @@ include "koneksi.php";
 
 if (isset($_POST['submit'])) {
 
-    $username = $_POST ['username'];
-    $password = $_POST ['password'];
-    $email = $_POST ['email'];
+  $username = $_POST ['username'];
+  $password = $_POST ['password'];
+  $email = $_POST ['email'];
 
-    if (!empty($username) && !empty($password) && !empty($email)) {
-       $query = "INSERT INTO tb_users(username, email, password)
-                VALUES ('$username', '$password', '$email')";
+  if (!empty($username) && !empty($password) && !empty($email)) {
 
-                $eksekusi = mysqli_query($koneksi, $query);
-    }
+     $query = "INSERT INTO tb_users(username, email, password)
+                   VALUES ('$username', '$email', '$password')";
+
+                   $eksekusi = mysqli_query($koneksi, $query);
+  }
 }
-
-
-?><!DOCTYPE html>
+?>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -61,8 +61,6 @@ if (isset($_POST['submit'])) {
             </tr>
 
             <tr>
-                <td></td>
-                <td>:</td>
                 <td>
                     <button type="submit" name="submit">Submit</button>
                 </td>
