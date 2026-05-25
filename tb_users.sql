@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: May 24, 2026 at 07:14 AM
+-- Generation Time: May 25, 2026 at 06:19 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.3.29
 
@@ -30,16 +30,9 @@ SET time_zone = "+00:00";
 CREATE TABLE `tb_users` (
   `id_users` int NOT NULL,
   `username` varchar(50) NOT NULL,
-  `email` varchar(50) NOT NULL,
-  `password` varchar(50) NOT NULL
+  `password` varchar(50) NOT NULL,
+  `email` varchar(50) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
-
---
--- Dumping data for table `tb_users`
---
-
-INSERT INTO `tb_users` (`id_users`, `username`, `email`, `password`) VALUES
-(20, 'headd', 'hhh', 'head@gmail.com');
 
 --
 -- Indexes for dumped tables
@@ -59,7 +52,7 @@ ALTER TABLE `tb_users`
 -- AUTO_INCREMENT for table `tb_users`
 --
 ALTER TABLE `tb_users`
-  MODIFY `id_users` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
+  MODIFY `id_users` int NOT NULL AUTO_INCREMENT;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
