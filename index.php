@@ -4,17 +4,17 @@ include "koneksi.php";
 
 if (isset($_POST['submit'])) {
 
-  $username = $_POST ['username'];
-  $password = $_POST ['password'];
-  $email = $_POST ['email'];
+    $username = $_POST ['username'];
+    $password = $_POST ['password'];
+    $email = $_POST ['email'];
 
-  if (!empty($username) && !empty($password) && !empty($email)) {
+    if (!empty($username) && !empty($username) && !empty($email)) {
 
-     $query = "INSERT INTO tb_users(username, email, password)
-                   VALUES ('$username', '$email', '$password')";
+        $query = "INSERT INTO tb_users(username, email, password)
+               VALUES ('$username', '$email', 'password')";
 
-                   $eksekusi = mysqli_query($koneksi, $query);
-  }
+               $eksekusi = mysqli_query($koneksi, $query);
+    }
 }
 ?>
 <!DOCTYPE html>
